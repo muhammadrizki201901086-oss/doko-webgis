@@ -1,0 +1,1 @@
+var json_BANGUNAN_6 = {"type":"FeatureCollection","name":"BANGUNAN_6","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"id":null,"NAMA":"INTAKE BUNIJAYA"},"geometry":{"type":"Point","coordinates":[107.189839725653428,-7.152396029272841]}}]}
